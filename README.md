@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gabriel-dsf/"><img src="./assets/icons/linkedin-logo.svg" width="100" height="34" alt="LinkedIn"></a> &nbsp;
-  <a href="https://freitasbtw.github.io/freitasdev/en/"><img src="./assets/icons/globe.svg" width="103" height="34" alt="Portfolio"></a> &nbsp;
-  <a href="https://x.com/Freitasbtw"><img src="./assets/icons/x-logo.svg" width="55" height="34" alt="X"></a>
+  <a href="https://www.linkedin.com/in/gabriel-dsf/"><img src="./assets/badges/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://freitasbtw.github.io/freitasdev/en/"><img src="./assets/badges/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://x.com/Freitasbtw"><img src="./assets/badges/twitter.svg" alt="Twitter"></a>
 </p>
 
 ---
