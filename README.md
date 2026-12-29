@@ -25,12 +25,6 @@
 | [**WhereItFalls**](https://github.com/freitasbtw/whereitfalls) | Geospatial risk analysis for predicted space debris reentries. | Python, FastAPI, PostGIS, React |
 | [**FluentWords**](https://github.com/freitasbtw/fluentwords) | Vocabulary learning platform with spaced repetition, progress tracking and subscriptions. | TypeScript, Next.js, Supabase, Stripe |
 
-## Technology stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,cs,dotnet,nodejs,react,nextjs,postgres,sqlite,supabase,aws,docker,git&perline=7" alt="Technology stack" />
-</p>
-
 ## GitHub activity
 
 <p align="center">
