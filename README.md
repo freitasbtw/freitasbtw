@@ -16,17 +16,6 @@
 
 ---
 
-## About me
-
-I'm a BI Analyst at JBS and an Information Systems student at FIAP, working at the intersection of data, software engineering and applied artificial intelligence.
-
-My focus is turning real business problems into useful, maintainable products — from analytical workflows and automation to full-stack applications and AI-assisted systems.
-
-- **Data & analytics:** SQL, business intelligence, data modeling and automation.
-- **Software engineering:** full-stack applications, APIs, relational databases and testing.
-- **Applied AI:** computer vision, intelligent assistants and AI-enabled workflows.
-- **Product development:** building SaaS products with attention to usability, security and business value.
-
 ## Selected projects
 
 | Project | What it does | Core technologies |
