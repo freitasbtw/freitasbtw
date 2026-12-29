@@ -31,18 +31,6 @@
   <img src="https://skillicons.dev/icons?i=python,ts,js,cs,dotnet,nodejs,react,nextjs,postgres,sqlite,supabase,aws,docker,git&perline=7" alt="Technology stack" />
 </p>
 
-| Area | Tools |
-| --- | --- |
-| Data & BI | SQL, Python, Qlik Sense, QlikView, Amazon Redshift, PostgreSQL |
-| Backend | Node.js, FastAPI, .NET, REST APIs, Supabase |
-| Frontend & mobile | TypeScript, React, Next.js, React Native, Expo, Tailwind CSS |
-| AI & automation | LLM integrations, computer vision, YOLO, Python automation |
-| Engineering & delivery | Git, GitHub Actions, Docker, automated testing, AWS |
-
-## Engineering principles
-
-I value simple architectures, clear domain boundaries, automated validation, secure defaults and documentation that evolves with the code. My approach to AI-assisted development emphasizes verification, maintainability and human oversight.
-
 ## GitHub activity
 
 <p align="center">
