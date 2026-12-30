@@ -25,6 +25,12 @@
 | [**WhereItFalls**](https://github.com/freitasbtw/whereitfalls) | Geospatial risk analysis for predicted space debris reentries. | Python, FastAPI, PostGIS, React |
 | [**FluentWords**](https://github.com/freitasbtw/fluentwords) | Vocabulary learning platform with spaced repetition, progress tracking and subscriptions. | TypeScript, Next.js, Supabase, Stripe |
 
+## Agent skills
+
+| Skill | What it does | Install |
+| --- | --- | --- |
+| [**Brazilian Humanizer**](https://github.com/freitasbtw/brazilian-humanizer) | Rewrites AI-sounding Brazilian Portuguese text into natural, direct PT-BR across 25 patterns, with a zero-dependency CLI validator. | `npx skills add freitasbtw/brazilian-humanizer` |
+
 ## GitHub activity
 
 <p align="center">
