@@ -30,6 +30,7 @@
 | Skill | What it does | Install |
 | --- | --- | --- |
 | [**Brazilian Humanizer**](https://github.com/freitasbtw/brazilian-humanizer) | Rewrites AI-sounding Brazilian Portuguese text into natural, direct PT-BR across 25 patterns, with a zero-dependency CLI validator. | `npx skills add freitasbtw/brazilian-humanizer` |
+| [**X Virality**](https://github.com/freitasbtw/x-virality) | Creates, audits (0-100 scorecard), rewrites, plans and analyzes organic X content with a zero-dependency CLI linter and metrics calculator. | `npx skills add freitasbtw/x-virality` |
 
 ## GitHub activity
 
